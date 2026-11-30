@@ -135,7 +135,7 @@ Goodbye!
 - [x] Option to search again
 
 ## Demo
-Video walkthrough soon.
+[LyricLink Walkthrough Video](https://youtu.be/7PiyF3fFWBs)
 
 ## Author
 Owen Minnich, https://github.com/omminnich
